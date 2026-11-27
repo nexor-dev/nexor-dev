@@ -13,5 +13,13 @@ I focus on creating clean, automated tools and enjoy working with Python.
 ### 📊 GitHub Stats
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nexor-dev&theme=radium&hide_border=true" height="150" alt="streak graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nexor-dev&layout=compact&theme=radium&hide_border=true" height="150" alt="languages graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nexor-dev&theme=radium" height="150" alt="languages graph" />
 </div>
+
+### 📫 Connect with me
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/1509126347992207390)
+
+---
+<p align="center">
+  <i>Always learning and building new things.</i>
+</p>
