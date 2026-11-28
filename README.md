@@ -1,6 +1,6 @@
-<h1 align="center">Hey 👋 What's Up?</h1>
+<h1 align="center">Hey! I'm Nexor 👋</h1>
 
-<h3 align="center">Developer focused on backend systems and Discord automation.</h3>
+<h3 align="center">I'm a developer living in Greece, focused on creating clean, automated tools, backend systems, and Discord applications using Python.</h3>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
@@ -10,8 +10,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="50" alt="sqlite logo"  />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" height="50" alt="discord logo"  />
 </div>
 
 ###
